@@ -66,69 +66,103 @@
 
     </section>
 
-    <section class="stats">
 
+    <!-- About: personal introduction and photo carousel -->
+    <section id="about" class="about-section">
+        <div class="section-kicker">A LITTLE ABOUT ME</div>
+        <div class="about-layout">
+            <div class="about-copy">
+                <h2>Curious about how things work.<br><em>Driven to build them better.</em></h2>
+                <p class="about-lead">
+                    Hey, I'm Rishav — a software engineer at AVEVA who enjoys understanding what happens
+                    behind the interface: how services communicate, how data moves, and what makes software dependable.
+                </p>
+                <p class="section-text">
+                    My day-to-day work has introduced me to C#, .NET, automation and CI/CD workflows.
+                    Outside work, I spend time exploring backend engineering and distributed systems, building
+                    small projects to learn how ideas like concurrency, persistence and messaging behave in practice.
+                </p>
+                <p class="section-text">
+                    Away from the screen, I like getting outdoors, travelling and finding new places to explore.
+                    I'm happiest when there's something new to learn — whether that's a system, a trail or a different perspective.
+                </p>
+                <div class="about-links">
+                    <a href="https://www.linkedin.com/in/rishav-sinha-1a269a282/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                    <a href="https://github.com/RishavSinha20" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+            </div>
+            <div class="photo-slider" aria-label="A few moments outside work">
+                <div class="slider-frame">
+                    <img class="about-slide is-active" src="images/rishav-outdoors-1.webp"
+                         alt="Rishav on a green mountain trail surrounded by tall trees" loading="lazy">
+                    <img class="about-slide" src="images/rishav-outdoors-2.webp"
+                         alt="Rishav enjoying a mountain view in the Himalayas" loading="lazy">
+                    <div class="slider-caption"><span>OFF THE CLOCK</span><span id="slide-counter">01 / 02</span></div>
+                </div>
+                <div class="slider-controls">
+                    <p>Somewhere beyond the screen.</p>
+                    <div class="slider-buttons">
+                        <button type="button" class="slider-arrow" id="slide-prev" aria-label="Previous photograph">←</button>
+                        <button type="button" class="slider-arrow" id="slide-next" aria-label="Next photograph">→</button>
+                    </div>
+                </div>
+                <div class="slider-dots" aria-label="Choose photograph">
+                    <button type="button" class="slider-dot is-active" data-slide="0" aria-label="Show photograph 1"></button>
+                    <button type="button" class="slider-dot" data-slide="1" aria-label="Show photograph 2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competitive programming snapshot -->
+    <section class="stats" id="codeforces">
         <div class="stat-card">
             <h3>901+</h3>
             <p>Codeforces Rating</p>
         </div>
-
         <div class="stat-card">
             <h3>3+</h3>
             <p>Backend Projects</p>
         </div>
-
         <div class="stat-card">
             <h3>Go</h3>
-            <p>Primary Language</p>
+            <p>Language I'm Exploring</p>
         </div>
-
     </section>
 
-    <section id="about">
-
-        <h2>About Me</h2>
-
-        <p class="section-text">
-            I enjoy building backend systems from scratch to understand
-            how distributed systems, databases and message queues work
-            internally.
-
-            My current interests include Golang, Kafka,
-            Redis internals, system design and scalable architectures.
-        </p>
-
-    </section>
-
-    <section id="experience">
-
+    <section id="experience" class="experience-section">
+        <div class="section-kicker">WHERE I'VE WORKED</div>
         <h2>Experience</h2>
-
-        <div class="experience-grid">
-
-            <div class="experience-card">
-
-                <div class="experience-header">
-                    <h3>Software Development Engineer (Intern)</h3>
-                    <span class="experience-company">Aveva</span>
+        <div class="experience-timeline">
+            <article class="experience-entry">
+                <div class="experience-meta"><span>JUL 2026 — PRESENT</span><span>HYDERABAD, INDIA</span></div>
+                <div class="experience-body">
+                    <h3>Software Engineer <span class="experience-company">AVEVA</span></h3>
+                    <p class="experience-type">Full-time · Hybrid</p>
+                    <p>Working on software quality and automation workflows in a product engineering environment, with a focus on reliable test execution and CI/CD processes.</p>
+                    <div class="experience-tags"><span>C#</span><span>.NET</span><span>Azure DevOps</span><span>Automation</span></div>
                 </div>
-
-                <p class="experience-duration">January 2024 - June 2024</p>
-
-                <p class="experience-description">
-                    [Add your experience description here - what you worked on, projects, and impact]
-                </p>
-
-                <div class="experience-tags">
-                    <span class="exp-tag">[Technology 1]</span>
-                    <span class="exp-tag">[Technology 2]</span>
-                    <span class="exp-tag">[Technology 3]</span>
+            </article>
+            <article class="experience-entry">
+                <div class="experience-meta"><span>JAN 2026 — JUN 2026</span><span>HYDERABAD, INDIA</span></div>
+                <div class="experience-body">
+                    <h3>Software Engineer Intern <span class="experience-company">AVEVA</span></h3>
+                    <p class="experience-type">Internship · On-site</p>
+                    <p>Contributed to UI automation and test infrastructure using C# and .NET. Worked with Azure DevOps YAML pipelines, including dynamic test-category execution and matrix-based job distribution across agents.</p>
+                    <div class="experience-tags"><span>C#</span><span>.NET</span><span>MSTest / NUnit</span><span>Azure DevOps YAML</span></div>
                 </div>
-
-            </div>
-
+            </article>
+            <article class="experience-entry">
+                <div class="experience-meta"><span>JUN 2025 — JUL 2025</span><span>HYDERABAD, INDIA</span></div>
+                <div class="experience-body">
+                    <h3>Summer Intern <span class="experience-company">AVEVA</span></h3>
+                    <p class="experience-type">Internship · On-site</p>
+                    <p>Completed a summer internship at AVEVA. Add a concise description of the team, tools and contributions from this internship when you have the details ready.</p>
+                    <div class="experience-tags"><span>Software Engineering</span><span>Internship</span></div>
+                </div>
+            </article>
         </div>
-
+        <p class="experience-note">Earlier campus roles and club involvement are kept separate from professional experience.</p>
     </section>
 
     <section id="projects">
