@@ -1236,3 +1236,43 @@ body { overflow-x: hidden; }
     .experience-entry { grid-template-columns: 1fr; }
     .project-buttons { flex-wrap: wrap; }
 }
+
+
+/* Larger, sharper About gallery */
+.about-layout {
+    grid-template-columns: minmax(0, .88fr) minmax(440px, 1.12fr);
+    gap: clamp(30px, 4.5vw, 64px);
+    align-items: center;
+}
+.photo-slider {
+    width: 100%;
+    max-width: 780px;
+    justify-self: end;
+}
+.slider-frame {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+    border-radius: 3px;
+}
+.about-slide {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    background: #e6e0d6;
+}
+@media (max-width: 1000px) {
+    .about-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 34px;
+    }
+    .photo-slider {
+        max-width: 760px;
+        justify-self: start;
+    }
+}
+@media (max-width: 600px) {
+    .photo-slider { max-width: 100%; }
+    .slider-frame { aspect-ratio: 4 / 3; }
+}
